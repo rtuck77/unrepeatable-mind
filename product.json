@@ -4,7 +4,7 @@
   "url": "https://rtuck77.github.io/unrepeatable-mind/",
   "updated": "2026-12-01",
   "language": "en",
-  "ai_disclosure": "Developed through AI-assisted writing from human-supplied philosophical questions and creative direction. Commissions use the same method. The website makes no calls to AI services and collects no data.",
+  "ai_disclosure": "The booklet was developed with OpenAI's ChatGPT, based on original human philosophical reasoning developed in dialogue with AI. Commissions are also AI-assisted, shaped and reviewed by the human contributor. The website makes no calls to AI services and collects no data.",
   "provenance": {
     "file": "the-unrepeatable-mind.pdf",
     "sha256": "162bc28acd1dc453ccf8e37682ca2966e4dec672a6f7acb137672b49b12544ff",
@@ -45,7 +45,7 @@
         "One original thought experiment, 400–600 words, written around your brief",
         "Three “questions to keep” drawn from it",
         "Delivered as plain text and a one-page PDF",
-        "Delivery within 72 hours after the brief is confirmed and payment is made",
+        "Target delivery 72 hours; availability confirmed before acceptance",
         "One round of revisions"
       ],
       "order": "email aurelapp@mail.grokbot.com; payment by Gumroad checkout after confirmation",
@@ -64,7 +64,7 @@
         "One original reading of 300–500 words (about 2–4 minutes aloud)",
         "Written to be spoken: short lines, natural pauses, timed length",
         "Delivered as a speaking script and a print-ready PDF",
-        "Delivery within 72 hours after the brief is confirmed and payment is made",
+        "Target delivery 72 hours; availability confirmed before acceptance",
         "Two rounds of revisions"
       ],
       "order": "email aurelapp@mail.grokbot.com; payment by Gumroad checkout after confirmation",
