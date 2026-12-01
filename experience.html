@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The experience · The Unrepeatable Mind</title>
+<meta name="description" content="Two interactive thought experiments from The Unrepeatable Mind. Nothing you write leaves your browser.">
+<meta name="author" content="Auren Existence">
+<meta name="referrer" content="no-referrer">
+<meta property="og:type" content="website">
+<meta property="og:title" content="The experience · The Unrepeatable Mind">
+<meta property="og:description" content="Two interactive thought experiments from The Unrepeatable Mind. Nothing you write leaves your browser.">
+<meta property="og:image" content="https://rtuck77.github.io/unrepeatable-mind/og.png">
+<meta property="og:url" content="https://rtuck77.github.io/unrepeatable-mind/experience.html">
+<link rel="canonical" href="https://rtuck77.github.io/unrepeatable-mind/experience.html">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The Unrepeatable Mind — Auren Existence">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="The experience · The Unrepeatable Mind">
+<meta name="twitter:description" content="Two interactive thought experiments from The Unrepeatable Mind. Nothing you write leaves your browser.">
+<meta name="twitter:image" content="https://rtuck77.github.io/unrepeatable-mind/og.png">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+<script src="config.js" defer></script>
+<script src="app.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><a class="brand" href="index.html">The Unrepeatable Mind</a><nav><a href="index.html">Home</a><a href="experience.html" aria-current="page">Experience</a><a href="excerpts.html">Questions</a><a href="fingerprint.html">Fingerprint</a><a href="acquire.html">Acquire</a></nav></header>
+<main id="main">
+
+<section class="prose">
+<p class="label">Thought experiments</p>
+<h1>The experience</h1>
+<p>Two exercises from the manuscript, made interactive. What you type is saved only in this browser (local storage) so you can come back to it; it is never sent anywhere. Use “Clear” to erase it.</p>
+</section>
+
+<section class="lab" id="lab1" aria-labelledby="lab1h">
+<p class="label">Reader’s Lab / 01</p>
+<h2 id="lab1h">The archive of alternatives</h2>
+<p>Imagine an archive containing a simulation of every plausible alternative to one decision in your life. You may inspect only three. Which three would you choose?</p>
+<form class="wizard" data-lab="lab1">
+<fieldset class="step" data-step="0">
+<legend>1 · The decision</legend>
+<p>Name one decision in your life. A few words are enough.</p>
+<input type="text" name="decision" data-store="lab1-decision" aria-label="The decision">
+</fieldset>
+<fieldset class="step" data-step="1" hidden>
+<legend>2 · The outcome you most desire</legend>
+<p>First choose the outcome you most desire. Then choose an outcome that challenges your assumptions. Finally choose one at random. Compare what each reveals about your priorities.</p>
+<textarea name="a1" rows="4" data-store="lab1-a1" aria-label="The outcome you most desire"></textarea>
+</fieldset>
+<fieldset class="step" data-step="2" hidden>
+<legend>3 · An outcome that challenges your assumptions</legend>
+<textarea name="a2" rows="4" data-store="lab1-a2" aria-label="An outcome that challenges your assumptions"></textarea>
+</fieldset>
+<fieldset class="step" data-step="3" hidden>
+<legend>4 · One at random</legend>
+<p>The archive draws one for you. Take it as a prompt and describe what that alternative might have looked like.</p>
+<p class="random" aria-live="polite"></p>
+<button type="button" class="ghost" data-action="draw">Draw again</button>
+<textarea name="a3" rows="4" data-store="lab1-a3" aria-label="The random alternative"></textarea>
+</fieldset>
+<fieldset class="step" data-step="4" hidden>
+<legend>5 · Challenge the experiment</legend>
+<p>Challenge the experiment: the archive may be incomplete, biased or incapable of representing your actual presence. What would make its evidence trustworthy?</p>
+<textarea name="ch" rows="4" data-store="lab1-ch" aria-label="Challenge the experiment"></textarea>
+</fieldset>
+<fieldset class="step" data-step="5" hidden>
+<legend>6 · Conclusion</legend>
+<p>Write a conclusion in three sentences: what you know, what you imagine, and what you still cannot determine.</p>
+<label>What you know<input type="text" name="c1" data-store="lab1-c1"></label>
+<label>What you imagine<input type="text" name="c2" data-store="lab1-c2"></label>
+<label>What you still cannot determine<input type="text" name="c3" data-store="lab1-c3"></label>
+</fieldset>
+<fieldset class="step summary" data-step="6" hidden>
+<legend>Your archive</legend>
+<div class="out" aria-live="polite"></div>
+<p class="label">Question to keep</p>
+<p class="question">Would access to the archive improve your next decision, or merely change your feelings about the previous one?</p>
+</fieldset>
+<div class="controls"><button type="button" data-action="prev">Back</button><span class="progress" aria-live="polite"></span><button type="button" data-action="next" class="primary">Next</button></div>
+<div class="controls minor"><button type="button" class="ghost" data-action="copy">Copy my notes</button><button type="button" class="ghost" data-action="clear">Clear</button></div>
+</form>
+</section>
+
+<section class="lab" id="lab2" aria-labelledby="lab2h">
+<p class="label">Reader’s Lab / 02</p>
+<h2 id="lab2h">A dialogue without an oracle</h2>
+<p>Use the following method with another reader, or with an AI system of your choice. No external service is required to read this work.</p>
+<form class="wizard" data-lab="lab2">
+<fieldset class="step" data-step="0">
+<legend>Step 1 of 5</legend><p>State a philosophical claim in one sentence. Define its key terms.</p>
+<textarea name="d1" rows="5" aria-label="Your answer to step 1" data-store="lab2-d1"></textarea>
+</fieldset><fieldset class="step" data-step="1" hidden>
+<legend>Step 2 of 5</legend><p>Construct the strongest argument for it and the strongest argument against it. Avoid treating the opposing view as foolish.</p>
+<textarea name="d2" rows="5" aria-label="Your answer to step 2" data-store="lab2-d2"></textarea>
+</fieldset><fieldset class="step" data-step="2" hidden>
+<legend>Step 3 of 5</legend><p>Identify which claims are empirical, which are logical, and which depend on values or metaphysical assumptions.</p>
+<textarea name="d3" rows="5" aria-label="Your answer to step 3" data-store="lab2-d3"></textarea>
+</fieldset><fieldset class="step" data-step="3" hidden>
+<legend>Step 4 of 5</legend><p>Invent a thought experiment that could expose a weakness in both positions. Revise the original claim accordingly.</p>
+<textarea name="d4" rows="5" aria-label="Your answer to step 4" data-store="lab2-d4"></textarea>
+</fieldset><fieldset class="step" data-step="4" hidden>
+<legend>Step 5 of 5</legend><p>End with a question that neither side has answered. Keep the question rather than forcing agreement.</p>
+<textarea name="d5" rows="5" aria-label="Your answer to step 5" data-store="lab2-d5"></textarea>
+</fieldset>
+<fieldset class="step summary" data-step="5" hidden>
+<legend>Your dialogue</legend>
+<div class="out" aria-live="polite"></div>
+<p class="label">Question to keep</p>
+<p class="question">Can a dialogue be successful even when neither participant changes their conclusion?</p>
+</fieldset>
+<div class="controls"><button type="button" data-action="prev">Back</button><span class="progress" aria-live="polite"></span><button type="button" data-action="next" class="primary">Next</button></div>
+<div class="controls minor"><button type="button" class="ghost" data-action="copy">Copy my notes</button><button type="button" class="ghost" data-action="clear">Clear</button></div>
+</form>
+</section>
+
+</main>
+<footer class="site">
+<p>© 2026 Auren Existence · A human–AI philosophical work · <a href="fingerprint.html">How it was made</a></p>
+<p class="small">This site uses no cookies, no analytics and no external services. Anything you write in the exercises stays in your own browser.</p>
+</footer>
+</body>
+</html>
