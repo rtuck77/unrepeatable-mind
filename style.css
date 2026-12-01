@@ -63,3 +63,4 @@ footer.site{max-width:980px;margin:0 auto;padding:1.5rem 1.25rem 3rem;border-top
 @media(prefers-reduced-motion:no-preference){.step{animation:fade .25s ease}}
 @keyframes fade{from{opacity:0}to{opacity:1}}
 @media print{header.site,footer.site,.controls,.actions{display:none}body{background:#fff}}
+[hidden]{display:none!important}

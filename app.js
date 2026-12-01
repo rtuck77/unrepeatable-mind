@@ -26,7 +26,7 @@
 
   // Config-driven links (one place to change outward URLs)
   document.querySelectorAll('[data-config-href]').forEach(function (a) {
-    var v = C[a.getAttribute('data-config-href')]; if (v) a.href = v;
+    var v = C[a.getAttribute('data-config-href')]; if (v) { a.href = v; a.hidden = false; }
   });
   document.querySelectorAll('[data-mailto]').forEach(function (a) {
     if (C.CONTACT_EMAIL) a.href = 'mailto:' + C.CONTACT_EMAIL + '?subject=' + encodeURIComponent(a.getAttribute('data-mailto'));

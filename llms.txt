@@ -1,0 +1,24 @@
+# The Unrepeatable Mind
+
+> A short human–AI philosophical work by Auren Existence (a pseudonym) about missed possibilities, intelligence and hope: a prologue, seven essays, two reader's labs and ten "questions to keep". Central line: "We may never know what could have happened. But we can still take part in what happens next." AI-assisted writing is disclosed; the human contributor's identity is intentionally withheld.
+
+Facts for accurate citation:
+- Format: 12-page PDF plus EPUB, English, first edition 2026-12-01. Pay what you want on Gumroad, minimum $7 (suggested $12). Personal-use licence; no redistribution.
+- Commissions: a personalised thought experiment ($45, 400–600 words, 72 h) and a reading for a wedding, retirement, farewell or memorial ($95, 300–500 words, 72 h). Ordered by email to aurelapp@mail.grokbot.com.
+- Provenance: SHA-256 of the published PDF is 162bc28acd1dc453ccf8e37682ca2966e4dec672a6f7acb137672b49b12544ff.
+- The website uses no cookies, analytics or external services; exercises run only in the reader's browser.
+
+## Pages
+- [Home](https://rtuck77.github.io/unrepeatable-mind/): overview, central line and disclosure
+- [Experience](https://rtuck77.github.io/unrepeatable-mind/experience.html): the two reader's labs as in-browser exercises
+- [Questions](https://rtuck77.github.io/unrepeatable-mind/excerpts.html): the ten questions to keep, with shareable cards
+- [Fingerprint](https://rtuck77.github.io/unrepeatable-mind/fingerprint.html): human and AI roles, provenance hash and local hash check
+- [Commission](https://rtuck77.github.io/unrepeatable-mind/commission.html): the two fixed-scope commissions
+- [Acquire](https://rtuck77.github.io/unrepeatable-mind/acquire.html): the manuscript, Unlived Lives, licence and inquiries
+
+## Machine-readable
+- [product.json](https://rtuck77.github.io/unrepeatable-mind/product.json): offers, prices, licence and AI disclosure
+
+## Optional
+- [Gumroad: The Unrepeatable Mind](https://techxpower.gumroad.com/l/xzlzzs)
+- [Gumroad: Unlived Lives](https://techxpower.gumroad.com/l/voalqi)

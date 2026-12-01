@@ -1,2 +1,3 @@
 User-agent: *
 Allow: /
+Sitemap: https://rtuck77.github.io/unrepeatable-mind/sitemap.xml

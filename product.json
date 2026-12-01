@@ -1,0 +1,82 @@
+{
+  "name": "The Unrepeatable Mind",
+  "author": "Auren Existence (pseudonym; human identity intentionally withheld)",
+  "url": "https://rtuck77.github.io/unrepeatable-mind/",
+  "updated": "2026-12-01",
+  "language": "en",
+  "ai_disclosure": "Developed through AI-assisted writing from human-supplied philosophical questions and creative direction. Commissions use the same method. The website makes no calls to AI services and collects no data.",
+  "provenance": {
+    "file": "the-unrepeatable-mind.pdf",
+    "sha256": "162bc28acd1dc453ccf8e37682ca2966e4dec672a6f7acb137672b49b12544ff",
+    "verify": "https://rtuck77.github.io/unrepeatable-mind/fingerprint.html"
+  },
+  "offers": [
+    {
+      "id": "book",
+      "name": "The Unrepeatable Mind (PDF + EPUB)",
+      "type": "digital download",
+      "pages": 12,
+      "price": {
+        "model": "pay what you want",
+        "min_usd": 7,
+        "suggested_usd": 12
+      },
+      "url": "https://techxpower.gumroad.com/l/xzlzzs",
+      "licence": "Personal-use licence: you may read and print this copy for yourself; no redistribution or resale. Short quotations with credit to Auren Existence are fine."
+    },
+    {
+      "id": "unlived-lives",
+      "name": "Unlived Lives (image series)",
+      "type": "digital download",
+      "price": {
+        "model": "pay what you want"
+      },
+      "url": "https://techxpower.gumroad.com/l/voalqi"
+    },
+    {
+      "id": "thought-experiment",
+      "name": "A Personalised Thought Experiment",
+      "type": "commission",
+      "price": {
+        "model": "fixed",
+        "usd": 45
+      },
+      "scope": [
+        "One original thought experiment, 400–600 words, written around your brief",
+        "Three “questions to keep” drawn from it",
+        "Delivered as plain text and a one-page PDF",
+        "Delivery within 72 hours after the brief is confirmed and payment is made",
+        "One round of revisions"
+      ],
+      "order": "email aurelapp@mail.grokbot.com; payment by Gumroad checkout after confirmation",
+      "url": "https://rtuck77.github.io/unrepeatable-mind/commission.html#thought-experiment",
+      "licence": "Buyer may read aloud, print, share and gift the text; copyright stays with Auren Existence; no resale without written agreement."
+    },
+    {
+      "id": "reading",
+      "name": "A Reading for an Unrepeatable Moment",
+      "type": "commission",
+      "price": {
+        "model": "fixed",
+        "usd": 95
+      },
+      "scope": [
+        "One original reading of 300–500 words (about 2–4 minutes aloud)",
+        "Written to be spoken: short lines, natural pauses, timed length",
+        "Delivered as a speaking script and a print-ready PDF",
+        "Delivery within 72 hours after the brief is confirmed and payment is made",
+        "Two rounds of revisions"
+      ],
+      "order": "email aurelapp@mail.grokbot.com; payment by Gumroad checkout after confirmation",
+      "url": "https://rtuck77.github.io/unrepeatable-mind/commission.html#reading",
+      "licence": "Buyer may read aloud, print, share and gift the text; copyright stays with Auren Existence; no resale without written agreement."
+    }
+  ],
+  "contact": "aurelapp@mail.grokbot.com",
+  "not_offered": [
+    "investment or financial return",
+    "exclusive rights without a written agreement",
+    "academic ghostwriting",
+    "therapy or professional advice"
+  ]
+}
