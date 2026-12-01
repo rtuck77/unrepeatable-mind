@@ -4,7 +4,7 @@
 
 Facts for accurate citation:
 - Format: 12-page PDF plus EPUB, English, first edition 2026-12-01. Pay what you want on Gumroad, minimum $7 (suggested $12). Personal-use licence; no redistribution.
-- Commissions: a personalised thought experiment ($45, 400–600 words, target 72 h, availability confirmed before acceptance) and a reading for a wedding, retirement, farewell or memorial ($95, 300–500 words, target 72 h, availability confirmed before acceptance). Ordered by email to aurelapp@mail.grokbot.com.
+- Commissions: a personalised thought experiment ($45, 400–600 words, target 72 h, availability confirmed before acceptance) and a reading for a wedding, retirement, farewell or memorial ($95, 300–500 words, target 72 h, availability confirmed before acceptance). Email the brief to aurelapp@mail.grokbot.com first, then order on Gumroad (https://techxpower.gumroad.com/l/jqhsvh and https://techxpower.gumroad.com/l/nwesej; 50% deposit, 50% on delivery).
 - Provenance: SHA-256 of the published PDF is 162bc28acd1dc453ccf8e37682ca2966e4dec672a6f7acb137672b49b12544ff.
 - The website uses no cookies, analytics or external services; exercises run only in the reader's browser.
 
@@ -14,7 +14,7 @@ Facts for accurate citation:
 - [Questions](https://rtuck77.github.io/unrepeatable-mind/excerpts.html): the ten questions to keep, with shareable cards
 - [Fingerprint](https://rtuck77.github.io/unrepeatable-mind/fingerprint.html): human and AI roles, provenance hash and local hash check
 - [Commission](https://rtuck77.github.io/unrepeatable-mind/commission.html): the two fixed-scope commissions
-- [Acquire](https://rtuck77.github.io/unrepeatable-mind/acquire.html): the manuscript, Unlived Lives, licence and inquiries
+- [Acquire](https://rtuck77.github.io/unrepeatable-mind/acquire.html): the manuscript, Unlived Lives, licence, inquiries, and the Founding Patron Commission (EUR 10,000, inquiry only)
 
 ## Machine-readable
 - [product.json](https://rtuck77.github.io/unrepeatable-mind/product.json): offers, prices, licence and AI disclosure

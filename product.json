@@ -48,8 +48,9 @@
         "Target delivery 72 hours; availability confirmed before acceptance",
         "One round of revisions"
       ],
-      "order": "email aurelapp@mail.grokbot.com; payment by Gumroad checkout after confirmation",
-      "url": "https://rtuck77.github.io/unrepeatable-mind/commission.html#thought-experiment",
+      "order": "email the brief to aurelapp@mail.grokbot.com first; availability confirmed before acceptance; then order on Gumroad (commission: 50% deposit, 50% on delivery)",
+      "url": "https://techxpower.gumroad.com/l/jqhsvh",
+      "page": "https://rtuck77.github.io/unrepeatable-mind/commission.html#thought-experiment",
       "licence": "Buyer may read aloud, print, share and gift the text; copyright stays with Auren Existence; no resale without written agreement."
     },
     {
@@ -67,9 +68,29 @@
         "Target delivery 72 hours; availability confirmed before acceptance",
         "Two rounds of revisions"
       ],
-      "order": "email aurelapp@mail.grokbot.com; payment by Gumroad checkout after confirmation",
-      "url": "https://rtuck77.github.io/unrepeatable-mind/commission.html#reading",
+      "order": "email the brief to aurelapp@mail.grokbot.com first; availability confirmed before acceptance; then order on Gumroad (commission: 50% deposit, 50% on delivery)",
+      "url": "https://techxpower.gumroad.com/l/nwesej",
+      "page": "https://rtuck77.github.io/unrepeatable-mind/commission.html#reading",
       "licence": "Buyer may read aloud, print, share and gift the text; copyright stays with Auren Existence; no resale without written agreement."
+    },
+    {
+      "id": "founding-patron",
+      "name": "Founding Patron Commission",
+      "type": "commission (inquiry only)",
+      "price": {
+        "model": "fixed",
+        "eur": 10000
+      },
+      "scope": [
+        "private companion edition: 7 new essays + 2 labs around the patron's question",
+        "signed digital certificate with SHA-256",
+        "dedication in future editions",
+        "one private online reading (pseudonymous)",
+        "process documentation dossier"
+      ],
+      "licence": "New text: exclusive, worldwide, 10 years, then non-exclusive perpetual; copyright stays with the author unless assigned in writing. Existing book: non-exclusive, non-transferable, one named programme, worldwide, 5 years, up to 10 excerpts of 300 words + the 10 question cards, with credit. Excludes the 1/1 master 'The Beauty of Becoming'.",
+      "order": "email aurelapp@mail.grokbot.com; written agreement before any payment",
+      "url": "https://rtuck77.github.io/unrepeatable-mind/acquire.html#patron"
     }
   ],
   "contact": "aurelapp@mail.grokbot.com",
